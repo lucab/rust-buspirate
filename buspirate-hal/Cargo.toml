@@ -3,6 +3,7 @@ name = "buspirate-hal"
 version = "0.1.0"
 authors = ["Martin Atkins <mart@degeneration.co.uk>"]
 edition = "2018"
+repository = { workspace = true }
 
 [dependencies]
 buspirate = { path = "../buspirate" }

@@ -1,2 +1,5 @@
 [workspace]
 members = ["buspirate", "buspirate-hal", "bpcli"]
+
+[workspace.package]
+repository = "https://github.com/apparentlymart/rust-buspirate.git"

@@ -3,6 +3,7 @@ name = "bpcli"
 version = "0.1.0"
 authors = ["Martin Atkins <mart@degeneration.co.uk>"]
 edition = "2018"
+repository = { workspace = true }
 
 [dependencies]
 serial-embedded-hal = "0.1.2"
